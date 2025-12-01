@@ -9,5 +9,3 @@ resource "null_resource" "test" {
     timestamp = "${timestamp()}"
   }
 }
-main.tf
-
